@@ -10,7 +10,7 @@ print(my_list.__contains__(2))
 print(my_list.__getitem__(0))
 
 # __setitem__
-my_list.__setitem__(0, 100)
+my_list.__setitem__(0, 10)
 print(my_list)
 
 # __delitem__
